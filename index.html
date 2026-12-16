@@ -3,58 +3,73 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Responsive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <!---header--->
     <header>
-      <h1>my learning platform</h1>
-      <p>this is my learning platform</p>
-    </header>
-    <!---navigation----->
-   <nav aria-label="Main Navigation">
-    <a href="https://www.google.com" target="_blank">
-        Google
-    </a>
+     <nav class="navbar">
+      <h2 class="logo">MyPortfolio</h2>
+
+      <ul class="nav-links">
+         <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+      </ul>
+     
 </nav>
-    <!--main content----->
-    <main id="home">
-      <!----article section----->
-      <article>
+</body>
+</header>
 
-        <article aria-labelledby="article-title">
-        <h2>about html5</h2>
+   <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>Learning Web Development and Building Creative Projects.</p>
+        <button>Explore Projects</button>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
         <p>
-          this is a paragraph that tells about the html5 and im now learning how
-          to use html5 semantics and structure
+            I am a Full Stack Development Intern interested in
+            HTML, CSS, JavaScript and responsive web design.
         </p>
-      </article>
-      <!---section---->
-       <section id="about" aria-labelledby="about-title"></section>
-        <h2>about us</h2>
-        <p>this is to inform about the understanding of section bar in html5</p>
-      </section>
+    </section>
 
-          <section id="services" aria-labelledby="services-title"></section>
-        <h2>our services</h2>
-        <p>this is to inform about the webdevelopment services we provide</p>
-      </section>
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2>My Projects</h2>
 
-      <!-- Aside Section -->
-        <aside>
-                <aside aria-label="Additional Information"></aside>
-            <h3>Quick Information</h3>
-            <p>HTML stands for HyperText Markup Language.</p>
-        </aside>
+        <div class="card-container">
 
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>A personal website created using HTML and CSS.</p>
+                <button>View Project</button>
+            </div>
 
+            <div class="card">
+                <h3>To-Do Application</h3>
+                <p>An application to manage daily tasks.</p>
+                <button>View Project</button>
+            </div>
 
-    </main>
+            <div class="card">
+                <h3>Expense Tracker</h3>
+                <p>A simple application to track daily expenses.</p>
+                <button>View Project</button>
+            </div>
 
-      <!-- Footer Section -->
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer id="contact">
-        <p>© 2026 My Website. All Rights Reserved.</p>
+        <p>© 2026 My Portfolio | All Rights Reserved</p>
     </footer>
 
-  </body>
+</body>
 </html>
