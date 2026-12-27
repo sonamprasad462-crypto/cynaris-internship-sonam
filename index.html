@@ -1,60 +1,99 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body>
-    <!---header--->
-    <header>
-      <h1>my learning platform</h1>
-      <p>this is my learning platform</p>
-    </header>
-    <!---navigation----->
-   <nav aria-label="Main Navigation">
-    <a href="https://www.google.com" target="_blank">
-        Google
-    </a>
-</nav>
-    <!--main content----->
-    <main id="home">
-      <!----article section----->
-      <article>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="A learning platform demonstrating HTML5 semantic structure, accessibility, and web development concepts.">
+    <meta name="author" content="My Learning Platform">
 
-        <article aria-labelledby="article-title">
-        <h2>about html5</h2>
+    <title>HTML5 Learning Platform | Semantic HTML</title>
+  </head>
+
+  <body>
+    <header id="home">
+      <h1>My Learning Platform</h1>
+      <p>Learning HTML5, web development, and accessibility.</p>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About HTML5</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#additional-info">Additional Information</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article aria-labelledby="article-title">
+        <h2 id="article-title">Understanding HTML5</h2>
+
         <p>
-          this is a paragraph that tells about the html5 and im now learning how
-          to use html5 semantics and structure
+          HTML5 is the standard markup language used to create and structure
+          content on web pages.
+        </p>
+
+        <p>
+          Semantic HTML elements provide meaningful information about the
+          structure and purpose of webpage content.
         </p>
       </article>
-      <!---section---->
-       <section id="about" aria-labelledby="about-title"></section>
-        <h2>about us</h2>
-        <p>this is to inform about the understanding of section bar in html5</p>
+
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About HTML5</h2>
+
+        <p>
+          HTML5 provides semantic elements that help browsers, developers, and
+          assistive technologies understand webpage content.
+        </p>
+
+        <p>
+          Using semantic elements improves accessibility, readability, and
+          website maintainability.
+        </p>
       </section>
 
-          <section id="services" aria-labelledby="services-title"></section>
-        <h2>our services</h2>
-        <p>this is to inform about the webdevelopment services we provide</p>
+      <section id="services" aria-labelledby="services-title">
+        <h2 id="services-title">Our Services</h2>
+
+        <ul>
+          <li>HTML5 Structure and Semantics</li>
+          <li>CSS Styling and Responsive Design</li>
+          <li>JavaScript Fundamentals</li>
+          <li>Web Accessibility</li>
+        </ul>
       </section>
 
-      <!-- Aside Section -->
-        <aside>
-                <aside aria-label="Additional Information"></aside>
-            <h3>Quick Information</h3>
-            <p>HTML stands for HyperText Markup Language.</p>
-        </aside>
+      <aside id="additional-info" aria-labelledby="info-title">
+        <h2 id="info-title">Quick Information</h2>
 
+        <p>
+          HTML stands for HyperText Markup Language. It is used to structure
+          content on the web.
+        </p>
 
-
+        <p>
+          Learn more about HTML5 from
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            MDN Web Docs </a
+          >.
+        </p>
+      </aside>
     </main>
 
-      <!-- Footer Section -->
     <footer id="contact">
-        <p>© 2026 My Website. All Rights Reserved.</p>
+      <h2>Contact Information</h2>
+      <p>Email: contact@example.com</p>
+      <p>&copy; 2026 My Learning Platform. All Rights Reserved.</p>
+      <p>Created as part of my Full Stack Development Internship.</p>
     </footer>
-
   </body>
 </html>
+
