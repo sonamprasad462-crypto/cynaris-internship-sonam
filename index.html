@@ -1,75 +1,147 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Responsive Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta
+      name="description"
+      content="A learning platform demonstrating HTML5, CSS advanced techniques, accessibility, and web development."
+    />
+    <meta name="author" content="My Learning Platform" />
+
+    <title>HTML5 Learning Platform | Advanced CSS</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="advanced_styles.css" />
   </head>
+
   <body>
-    <!---header--->
-    <header>
-     <nav class="navbar">
-      <h2 class="logo">MyPortfolio</h2>
+    <header id="home">
+      <nav class="navbar" aria-label="Main navigation">
+        <h2 class="logo">My Learning Platform</h2>
 
-      <ul class="nav-links">
-         <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About HTML5</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#animations">Animations</a></li>
+          <li><a href="#additional-info">Information</a></li>
           <li><a href="#contact">Contact</a></li>
-      </ul>
-     
-</nav>
-</body>
-</header>
+        </ul>
 
-   <!-- Hero Section -->
-    <section class="hero" id="home">
-        <h1>Welcome to My Portfolio</h1>
-        <p>Learning Web Development and Building Creative Projects.</p>
-        <button>Explore Projects</button>
-    </section>
+        <label class="theme-control" for="theme-toggle">
+          <input type="checkbox" id="theme-toggle" />
+          <span>Dark mode</span>
+        </label>
+      </nav>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2>About Me</h2>
+      <section class="hero">
+        <h1>Welcome to My Learning Platform</h1>
+        <p>Explore HTML5, CSS Advanced Techniques and Web Development.</p>
+        <a class="primary-button" href="#services">Explore More</a>
+      </section>
+    </header>
+
+    <main>
+      <article class="content-section" aria-labelledby="article-title">
+        <h2 id="article-title">Understanding HTML5</h2>
         <p>
-            I am a Full Stack Development Intern interested in
-            HTML, CSS, JavaScript and responsive web design.
+          HTML5 is the standard markup language used to create and structure
+          content on web pages.
         </p>
-    </section>
+        <p>
+          Semantic HTML elements provide meaningful information about the
+          structure and purpose of webpage content.
+        </p>
+      </article>
 
-    <!-- Projects Section -->
-    <section class="projects" id="projects">
-        <h2>My Projects</h2>
+      <section id="about" class="content-section">
+        <h2>About HTML5</h2>
+        <p>
+          HTML5 provides semantic elements that help browsers, developers, and
+          assistive technologies understand webpage content.
+        </p>
+        <p>
+          Using semantic elements improves accessibility, readability, and
+          website maintainability.
+        </p>
+      </section>
+
+      <section id="services" class="content-section">
+        <h2>Our Services</h2>
 
         <div class="card-container">
+          <article class="card">
+            <h3>HTML5 Development</h3>
+            <p>Learn semantic HTML and accessible webpage structures.</p>
+          </article>
 
-            <div class="card">
-                <h3>Portfolio Website</h3>
-                <p>A personal website created using HTML and CSS.</p>
-                <button>View Project</button>
-            </div>
+          <article class="card">
+            <h3>CSS Styling</h3>
+            <p>Build attractive and responsive user interfaces.</p>
+          </article>
 
-            <div class="card">
-                <h3>To-Do Application</h3>
-                <p>An application to manage daily tasks.</p>
-                <button>View Project</button>
-            </div>
-
-            <div class="card">
-                <h3>Expense Tracker</h3>
-                <p>A simple application to track daily expenses.</p>
-                <button>View Project</button>
-            </div>
-
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>Understand programming fundamentals and interactions.</p>
+          </article>
         </div>
-    </section>
+      </section>
 
-    <!-- Footer -->
+      <section id="animations" class="content-section">
+        <h2>CSS Animation Demonstration</h2>
+
+        <div class="animation-card">
+          <h3>Loading Spinner</h3>
+          <div
+            class="spinner"
+            role="status"
+            aria-label="Loading demonstration"
+          ></div>
+          <p>CSS-only animated loading spinner.</p>
+        </div>
+
+        <div class="animation-card">
+          <h3>Progress Bar</h3>
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Learning progress"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="70"
+          >
+            <div class="progress-fill"></div>
+          </div>
+          <p>Learning progress: 70%</p>
+        </div>
+      </section>
+
+      <aside id="additional-info" class="content-section">
+        <h2>Quick Information</h2>
+        <p>
+          HTML stands for HyperText Markup Language. It is used to structure
+          content on the web.
+        </p>
+
+        <p>
+          Learn more from
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            MDN Web Docs </a
+          >.
+        </p>
+      </aside>
+    </main>
+
     <footer id="contact">
-        <p>© 2026 My Portfolio | All Rights Reserved</p>
+      <h2>Contact Information</h2>
+      <p>Email: contact@example.com</p>
+      <p>&copy; 2026 My Learning Platform. All Rights Reserved.</p>
+      <p>Created as part of my Full Stack Development Internship.</p>
     </footer>
-
-</body>
+  </body>
 </html>
