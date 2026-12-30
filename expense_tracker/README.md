@@ -45,7 +45,7 @@ expense_tracker/
 
 ## Live Demo
 
-[View PennyWise Live Demo](ADD_GITHUB_PAGES_LINK_HERE)
+[View PennyWise Live Demo](https://sonamprasad462-crypto.github.io/cynaris-internship-sonam/expense_tracker/)
 
 ## Screenshot
 
