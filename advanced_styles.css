@@ -1,0 +1,242 @@
+/* =========================================
+   W2D1 - Advanced CSS
+   ========================================= */
+
+/* 1. CSS custom properties - Light theme */
+:root {
+  color-scheme: light;
+
+  --page-bg: #f4f7fb;
+  --surface: #ffffff;
+  --text-color: #222222;
+  --primary: #007bff;
+  --nav-bg: #222222;
+  --accent: #ff9800;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* 2. Dark theme using CSS checkbox */
+body:has(#theme-toggle:checked) {
+  color-scheme: dark;
+
+  --page-bg: #151923;
+  --surface: #242b38;
+  --text-color: #f4f4f4;
+  --primary: #64aaff;
+  --nav-bg: #10141c;
+  --accent: #ffc46b;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* Global styling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background-color: var(--page-bg);
+  color: var(--text-color);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* 3. Sticky navigation */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: var(--nav-bg);
+  box-shadow: var(--shadow);
+}
+
+/* Navigation links */
+.nav-links a {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* 4. Theme switcher */
+.theme-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.theme-control input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* 5. Hero section */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--surface);
+  color: var(--text-color);
+  padding: 4rem 1.5rem;
+}
+
+/* Decorative pseudo-element */
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  top: -60px;
+  right: 8%;
+  border: 15px solid var(--primary);
+  border-radius: 50%;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+/* Decorative underline using ::after */
+.hero h1::after {
+  content: "";
+  display: block;
+  width: 75px;
+  height: 4px;
+  margin: 12px auto;
+  background-color: var(--accent);
+  border-radius: 5px;
+}
+
+/* Primary button */
+.primary-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 22px;
+  border-radius: 6px;
+  background-color: var(--primary);
+  color: white;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+
+/* 6. Content sections */
+.content-section {
+  position: relative;
+  margin: 25px auto;
+  padding: 35px 5%;
+  max-width: 1200px;
+  background-color: var(--surface);
+  color: var(--text-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+/* Section decorative pseudo-element */
+.content-section h2::before {
+  content: "✦ ";
+  color: var(--accent);
+}
+
+/* 7. Project cards */
+.card {
+  background-color: var(--surface);
+  color: var(--text-color);
+  border: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+/* 8. Animation demonstration */
+.animation-card {
+  margin: 20px 0;
+  padding: 25px;
+  background-color: var(--page-bg);
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* CSS-only loading spinner */
+.spinner {
+  width: 50px;
+  height: 50px;
+  margin: 20px auto;
+  border: 5px solid rgba(128, 128, 128, 0.25);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* CSS-only progress bar */
+.progress-track {
+  width: 100%;
+  height: 18px;
+  margin: 20px 0;
+  overflow: hidden;
+  background-color: rgba(128, 128, 128, 0.25);
+  border-radius: 20px;
+}
+
+.progress-fill {
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: inherit;
+  animation: progress-load 1.5s ease-out;
+}
+
+@keyframes progress-load {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 70%;
+  }
+}
+
+/* 9. Footer */
+footer {
+  position: relative;
+  padding: 30px 5%;
+  background-color: var(--nav-bg);
+  color: white;
+  text-align: center;
+}
+
+footer::before {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin: 0 auto 15px;
+  background-color: var(--accent);
+}
+
+/* 10. Accessibility - reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

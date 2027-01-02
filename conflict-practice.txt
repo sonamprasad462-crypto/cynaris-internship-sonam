@@ -1,0 +1,3 @@
+Resolved merge conflict:
+- Content from week-1-day-5 branch
+- Content from conflict-practice branch
